@@ -1,0 +1,19 @@
+[project]
+name = "practiceproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+
+dependencies = [
+    "langchain",
+    "langchain-community",
+    "langchain-openai",
+    "langchain-text-splitters",
+    "langchain-pinecone",
+    "openai",
+    "pypdf",
+    "bs4",
+    "python-dotenv",
+    "tiktoken",
+]
